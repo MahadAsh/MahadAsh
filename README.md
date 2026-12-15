@@ -9,11 +9,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, Java, React, Node.js, Express, MongoDB, PyTorch, Hugging Face, scikit-learn, Pandas, Jupyter, FastAPI, Streamlit, Git"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Stats: Commits 94, PRs 14, Issues 1, Stars 0, Repos 20"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 30%, JavaScript 29%, Jupyter Notebook 10%, ShaderLab 9%, Python 9%, Other 13%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Stats: Commits 95, PRs 13, Issues 0, Stars 0, Repos 20"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 31%, TypeScript 29%, Jupyter Notebook 10%, ShaderLab 9%, Python 8%, Other 13%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="130 contributions in the last 12 months. Current streak 3 days, longest 4 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="129 contributions in the last 12 months. Current streak 2 days, longest 4 days."></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
