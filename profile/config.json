@@ -1,0 +1,79 @@
+{
+  "username": "MahadAsh",
+  "name": "MAHAD",
+  "role": "Software engineer in the making",
+  "focus": "Agentic AI · Data Engineering · MERN",
+  "location": "Pakistan",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 168, "top": 42, "size": 126 },
+    "outline": [
+      [185, 98], [186, 86], [191, 71], [199, 61], [209, 54], [222, 51], [232, 50], [242, 51], [254, 54],
+      [266, 57], [271, 64], [274, 68], [275, 72], [272, 76], [274, 84], [271, 95], [278, 96], [279, 102],
+      [277, 107], [279, 115], [277, 121], [275, 128], [275, 134], [274, 139], [276, 146], [273, 153],
+      [262, 155], [250, 157], [253, 164], [260, 168], [174, 168], [187, 162], [200, 155], [201, 140],
+      [196, 128], [189, 115], [184, 104]
+    ]
+  },
+  "about": [
+    { "message": "build AegisAI, a guardrail proxy for LLM agents (final year project)", "date": "now" },
+    { "message": "go deeper into machine learning and data engineering pipelines", "date": "now" },
+    { "message": "release LoRA-XBERT-Hybrid, explainable hate speech detection", "date": "Dec 2026" },
+    { "message": "ship an offline-first POS for DRYP, the cafe I run", "date": "Dec 2026" },
+    { "message": "join GitHub while studying software engineering at FAST NUCES", "date": "Nov 2024" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "Hugging Face", "icon": "huggingface" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Streamlit", "icon": "streamlit" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "LoRA-XBERT-Hybrid",
+      "url": "https://github.com/MahadAsh/LoRA-XBERT-Hybrid",
+      "description": "Flags hate speech and highlights the words behind each decision, training 2.65M of BERT's 109.7M weights.",
+      "language": "Python",
+      "tags": ["nlp", "lora", "explainable-ai"]
+    },
+    {
+      "name": "Hybrid Ticket Retrieval",
+      "url": "https://github.com/MahadAsh/Dual-GPU-Ticket-Classification",
+      "description": "Support ticket search built from scratch in PyTorch, blending TF-IDF keywords with GloVe meaning.",
+      "language": "Jupyter Notebook",
+      "tags": ["pytorch", "retrieval", "dual-gpu"]
+    },
+    {
+      "name": "Urban Environmental Intelligence",
+      "url": "https://github.com/MahadAsh/Urban-Environmental-Intelligence-Model",
+      "description": "A year of hourly air quality from 100 sensor nodes, turned into an interactive dashboard.",
+      "language": "Python",
+      "tags": ["duckdb", "streamlit", "pca"]
+    },
+    {
+      "name": "Ruto",
+      "url": "https://github.com/MahadAsh/Ruto",
+      "description": "Enter a destination and Ruto finds the fun and historical viewpoints along your route.",
+      "language": "JavaScript",
+      "tags": ["react", "maps", "hugging-face"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "globe", "url": "https://mahadsportfolio.vercel.app/" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/MahadAsh" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/mahad-ashraf/" },
+    { "name": "Email", "icon": "gmail", "url": "mailto:mahad8ash@gmail.com" }
+  ]
+}
